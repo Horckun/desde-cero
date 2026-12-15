@@ -1,0 +1,3 @@
+const {test}=require('node:test'),assert=require('node:assert/strict'),E=require('../engine.js');const T=1800000000000;
+test('existing shower costs four and records sixty hygiene without overflow',()=>{const s=E.createState(T);s.cash=10;s.hygiene=70;assert.ok(E.act(s,'shower',null,T).ok);assert.equal(s.cash,6);assert.equal(s.hygiene,100);assert.equal(s.ledger.expenses.hygiene,4);assert.equal(E.act(s,'shower',null,T).ok,false);assert.equal(s.cash,6);});
+test('unaffordable shower preserves cash hygiene and ledger',()=>{const s=E.createState(T);s.cash=3;s.hygiene=10;assert.equal(E.act(s,'shower',null,T).ok,false);assert.equal(s.cash,3);assert.equal(s.hygiene,10);assert.equal(s.ledger.expenses.hygiene,0);});
