@@ -1,0 +1,11 @@
+DESDE CERO · Demo gratuita 0.3.2 en desarrollo
+
+Extrae el ZIP completo en una carpeta de tu PC. Abre index.html con Microsoft Edge o Chrome. En Windows, JUGAR.cmd abre la misma página en el navegador predeterminado. Puedes jugar sin conexión.
+
+Crea tu personaje. Usa el botón de recados o la barra espaciadora para ganar 1 € por acción, hasta cuatro veces por segundo. Compra ropa en Mercado para acceder a tu primer empleo. Vigila tu saciedad, energía, higiene y salud.
+
+¿Repartir en bici o cobrar un alquiler? En Mi patrimonio puedes cambiar de uso. Retira el alquiler antes de vender. En Mi rutina configura tus gastos y la reserva que quieres proteger mientras descansas. Al volver se calcula el tiempo transcurrido.
+
+El guardado es local. Usa una sola pestaña, la misma carpeta y el mismo navegador en modo normal. Antes de actualizar, mover el juego o borrar datos del navegador, usa Mi rutina → Exportar partida y conserva el JSON fuera de la carpeta. Si falla el guardado, exporta antes de cerrar.
+
+Para recuperar el progreso, abre la nueva versión, crea un personaje temporal si hace falta y elige Mi rutina → Importar copia. Selecciona tu JSON y confirma. Esto sustituye la partida abierta. No hay sincronización en la nube.
