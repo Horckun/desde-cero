@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "created": 1800000000000,
+  "lastTime": 1800000000000,
+  "cash": 1450.75,
+  "earned": 0,
+  "food": 80,
+  "energy": 85,
+  "health": 100,
+  "hygiene": 75,
+  "assets": {
+    "clothes": "use",
+    "bike": "rent",
+    "room": "use"
+  },
+  "resting": false,
+  "started": true,
+  "lastClick": 0,
+  "lastWork": 1799999990000,
+  "lastAid": 0,
+  "spent": 0,
+  "budgetDay": 20833,
+  "profile": {
+    "name": "Mi vida anterior",
+    "sex": "boy",
+    "hair": "short",
+    "hairColor": "#49352c",
+    "skin": "#c88b68",
+    "face": "soft",
+    "body": "medium",
+    "height": 175
+  },
+  "routine": {
+    "food": "off",
+    "lodging": false,
+    "care": false,
+    "budget": 20,
+    "reserve": 10
+  }
+}

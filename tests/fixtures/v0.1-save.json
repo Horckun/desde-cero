@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "created": 1800000000000,
+  "lastTime": 1800000000000,
+  "cash": 317.25,
+  "earned": 0,
+  "food": 80,
+  "energy": 85,
+  "health": 100,
+  "hygiene": 75,
+  "assets": {
+    "clothes": "use",
+    "scooter": "rent",
+    "bike": "use"
+  },
+  "resting": false,
+  "started": true,
+  "lastClick": 0,
+  "lastWork": 0,
+  "lastAid": 0,
+  "spent": 0,
+  "budgetDay": 20833,
+  "profile": {
+    "name": "Partida anterior",
+    "sex": "boy",
+    "hair": "short",
+    "hairColor": "#49352c",
+    "skin": "#c88b68",
+    "face": "soft",
+    "body": "medium",
+    "height": 175
+  },
+  "routine": {
+    "food": "cheap",
+    "care": true,
+    "lodging": false,
+    "budget": 18,
+    "reserve": 50
+  }
+}
