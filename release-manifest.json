@@ -1,0 +1,13 @@
+{
+  "version": "0.3.3",
+  "algorithm": "SHA-256",
+  "runtime": {
+    "index.html": "eefe7e044183311a91a5ae12e7d5026de5efed3623eab8fa5276a8176f9a07b8",
+    "styles.css": "d8e586983fdb7e33fa9166942c1119de4c14e1d28bf748a6fc084ed6ab4c740f",
+    "engine.js": "b0658ac664406d62ed7ec5ad92aa1dfe07b2822503edf7833e10ea6630383ab4",
+    "art.js": "388eccaaa856bff7c596875748271266394959ba0edf51a592d82f6064f9e1b4",
+    "interiors.js": "ba68dd3d1eb3b66e4cd029e0ed944cb3fa201c7ae75ad1622185cca60d3d5b1d",
+    "app.js": "144a2534cebb35cd683870c134ac12a3b052e541137a7bf9cb3b6bdab0a5df32",
+    "JUGAR.cmd": "3a12ff04bc5764e61876b056998b05a3db77686e86927f251745bc4405ffb9c8"
+  }
+}

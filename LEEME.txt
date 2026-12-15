@@ -1,4 +1,4 @@
-DESDE CERO · Demo gratuita 0.3.2 en desarrollo
+DESDE CERO · Demo gratuita 0.3.3 en desarrollo
 
 Extrae el ZIP completo en una carpeta de tu PC. Abre index.html con Microsoft Edge o Chrome. En Windows, JUGAR.cmd abre la misma página en el navegador predeterminado. Puedes jugar sin conexión.
 
